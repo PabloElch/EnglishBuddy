@@ -1,6 +1,6 @@
 import { StyleProp, Text, View, ViewStyle } from "react-native";
 
-import { fontFamily, fontWeight } from "@/theme";
+import { fontFamily, fontWeight as themeFontWeight } from "@/theme";
 
 type SpeechBubbleProps = {
   text: string;
@@ -38,8 +38,8 @@ export function SpeechBubble({
               : fontFamily.medium,
           fontWeight:
             fontWeight === "semibold"
-              ? fontWeight.semibold
-              : fontWeight.medium,
+              ? themeFontWeight.semibold
+              : themeFontWeight.medium,
           fontSize: 20,
           lineHeight: 28,
         }}

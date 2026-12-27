@@ -1,5 +1,7 @@
 const mascotLogo = require("../../assets/images/moscot-logo.png");
 const mascotWelcome = require("../../assets/images/mascot-welcome.png");
+const onboardingFox = require("../../assets/images/onboarding-fox.png");
+const planFox = require("../../assets/images/plan-fox.png");
 const mascotAuth = require("../../assets/images/mascot-auth.png");
 const earth = require("../../assets/images/earth.png");
 const palace = require("../../assets/images/palace.png");
@@ -17,6 +19,8 @@ const partialReactLogo = require("../../assets/images/partial-react-logo.png");
 export const images = {
   mascotLogo,
   mascotWelcome,
+  onboardingFox,
+  planFox,
   mascotAuth,
   earth,
   palace,
