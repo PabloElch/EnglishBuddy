@@ -15,6 +15,9 @@ const androidIconForeground = require("../../assets/images/android-icon-foregrou
 const androidIconMonochrome = require("../../assets/images/android-icon-monochrome.png");
 const reactLogo = require("../../assets/images/react-logo.png");
 const partialReactLogo = require("../../assets/images/partial-react-logo.png");
+const googleLogo = require("../../assets/images/google.svg");
+const facebookLogo = require("../../assets/images/facebook.svg");
+const appleLogo = require("../../assets/images/apple.svg");
 
 export const images = {
   mascotLogo,
@@ -34,4 +37,7 @@ export const images = {
   androidIconMonochrome,
   reactLogo,
   partialReactLogo,
+  googleLogo,
+  facebookLogo,
+  appleLogo,
 };
