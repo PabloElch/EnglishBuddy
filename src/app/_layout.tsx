@@ -8,12 +8,29 @@ import { useEffect } from "react";
 SplashScreen.preventAutoHideAsync();
 
 export default function RootLayout() {
-  const [loaded, error] = useFonts({
-    "Poppins-Regular": require("../../assets/fonts/Poppins-Regular.ttf"),
-    "Poppins-Medium": require("../../assets/fonts/Poppins-Medium.ttf"),
-    "Poppins-SemiBold": require("../../assets/fonts/Poppins-SemiBold.ttf"),
-    "Poppins-Bold": require("../../assets/fonts/Poppins-Bold.ttf"),
-  });
+  const [loaded, error] = useFonts([
+    {
+      fontFamily: "Poppins",
+      fontDefinitions: [
+        {
+          path: require("../../assets/fonts/Poppins-Regular.ttf"),
+          weight: 400,
+        },
+        {
+          path: require("../../assets/fonts/Poppins-Medium.ttf"),
+          weight: 500,
+        },
+        {
+          path: require("../../assets/fonts/Poppins-SemiBold.ttf"),
+          weight: 600,
+        },
+        {
+          path: require("../../assets/fonts/Poppins-Bold.ttf"),
+          weight: 700,
+        },
+      ],
+    },
+  ]);
 
   useEffect(() => {
     if (loaded || error) {
@@ -25,5 +42,9 @@ export default function RootLayout() {
     return null;
   }
 
-  return <Stack />;
+  return (
+    <Stack>
+      <Stack.Screen name="onboarding" options={{ headerShown: false }} />
+    </Stack>
+  );
 }

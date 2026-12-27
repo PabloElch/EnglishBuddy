@@ -2,10 +2,17 @@ import type { TextStyle } from "react-native";
 import { colors } from "./colors";
 
 export const fontFamily = {
-  regular: "Poppins-Regular",
-  medium: "Poppins-Medium",
-  semibold: "Poppins-SemiBold",
-  bold: "Poppins-Bold",
+  regular: "Poppins",
+  medium: "Poppins",
+  semibold: "Poppins",
+  bold: "Poppins",
+} as const;
+
+export const fontWeight = {
+  regular: "400",
+  medium: "500",
+  semibold: "600",
+  bold: "700",
 } as const;
 
 export const typography = {
